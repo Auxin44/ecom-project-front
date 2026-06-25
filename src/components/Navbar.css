@@ -1,0 +1,129 @@
+.navbar{
+
+    position:sticky;
+    top:0;
+
+    background:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 8%;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    z-index:999;
+
+}
+
+.logo{
+
+    font-size:32px;
+    font-weight:700;
+    color:#2563eb;
+
+}
+
+.logo a{
+
+    color:#2563eb;
+
+}
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    font-size:18px;
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#2563eb;
+
+}
+
+.nav-right{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.login-btn{
+
+    color:#2563eb;
+    font-weight:600;
+
+}
+
+.signup-btn{
+
+    background:#2563eb;
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+}
+
+.signup-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.username{
+
+    font-weight:600;
+
+}
+
+.logout-btn{
+
+    border:none;
+    background:#ef4444;
+
+    color:white;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+}
+
+.logout-btn:hover{
+
+    background:#dc2626;
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+gap:20px;
+
+}
+
+.nav-links{
+
+gap:20px;
+
+}
+
+}
